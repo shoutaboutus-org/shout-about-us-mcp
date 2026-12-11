@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.shoutaboutus-org/shout-about-us-mcp",
   "title": "Shout About Us",
-  "description": "Review management API: onboard businesses, review data from 80+ sites, AI reply drafts, reply posting with approval, review requests, removals.",
+  "description": "Review management API: reviews from 80+ sites, AI reply drafts, approved reply posting, requests.",
   "websiteUrl": "https://docs.shoutaboutus.com/docs/mcp",
   "repository": {
     "url": "https://github.com/shoutaboutus-org/shout-about-us-mcp",
