@@ -1,0 +1,23 @@
+{
+  "name": "shoutaboutus",
+  "version": "0.3.0",
+  "description": "Shout About Us review management API in Claude Code: onboard businesses, read reviews and insights, draft and post replies, send review requests and request removals. Live actions always need your approval.",
+  "author": {
+    "name": "Shout About Us",
+    "url": "https://www.shoutaboutus.com"
+  },
+  "homepage": "https://docs.shoutaboutus.com/docs/mcp",
+  "license": "MIT",
+  "keywords": [
+    "reviews",
+    "review-management",
+    "google-reviews",
+    "mcp"
+  ],
+  "mcpServers": {
+    "shoutaboutus": {
+      "type": "http",
+      "url": "https://mcp.shoutaboutus.com/mcp"
+    }
+  }
+}

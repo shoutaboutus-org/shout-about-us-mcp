@@ -1,0 +1,17 @@
+{
+  "description": "Ask the user before any Shout About Us action that publishes, sends or uses allowance.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__plugin_shoutaboutus_shoutaboutus__(post_reply|delete_reply|send_review_request|request_review_removal|create_account|send_connection_request)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/confirm.mjs\"",
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}

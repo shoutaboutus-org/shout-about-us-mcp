@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.shoutaboutus-org/shout-about-us-mcp",
+  "title": "Shout About Us",
+  "description": "Review management API: onboard businesses, review data from 80+ sites, AI reply drafts, reply posting with approval, review requests, removals.",
+  "websiteUrl": "https://docs.shoutaboutus.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/shoutaboutus-org/shout-about-us-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.shoutaboutus.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <Shout About Us API key>. A free sandbox key works (sample data).",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "X-SAU-Environment",
+          "description": "development for pilot keys; default production. Sandbox keys always use the sandbox.",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

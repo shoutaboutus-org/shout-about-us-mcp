@@ -1,0 +1,17 @@
+{
+  "name": "shoutaboutus",
+  "owner": {
+    "name": "Shout About Us",
+    "url": "https://www.shoutaboutus.com"
+  },
+  "metadata": {
+    "description": "Official Shout About Us plugins for Claude Code: the review management API for marketplaces and platforms."
+  },
+  "plugins": [
+    {
+      "name": "shoutaboutus",
+      "source": "./plugin",
+      "description": "Shout About Us review management API in Claude Code: reviews, insights, AI reply drafts, reply posting with confirmation, review requests and removal requests."
+    }
+  ]
+}
